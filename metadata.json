@@ -1,0 +1,6 @@
+{
+  "name": "Kharcha",
+  "description": "Student expense tracker visual shell for India built with Kotlin and Jetpack Compose (com.kharcha.app).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
