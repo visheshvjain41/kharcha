@@ -1,0 +1,3 @@
+<resources>
+    <string name="reader_setup_steps">1. In Accessibility, tap Installed apps (or Installed services).\n2. Tap Kharcha, turn on Use Kharcha, then tap Allow.\n3. Return to Kharcha.</string>
+</resources>
